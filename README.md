@@ -1,3 +1,9 @@
+This project is now archived.
+
+Here is a new project inspired by this repository: [https://github.com/tofu13/READY.](https://github.com/tofu13/READY.)
+
+---
+
 A simple 6502 processor emulator written in Python.
 
 Examples are compiled with [ACME](https://www.esw-heim.tu-clausthal.de/~marco/smorbrod/acme/) in `examples/compile.sh`
